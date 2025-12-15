@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Helmet Detection Web</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>🦺 Helmet Detection Web App</h1>
+
+<div class="container">
+
+    <!-- ================== ẢNH ================== -->
+    <div class="box">
+        <h2>📷 Nhận diện từ Ảnh</h2>
+        <input type="file" id="imageInput" accept="image/*">
+        <button onclick="uploadImage()">Upload & Detect</button>
+        <img id="imageResult" class="result-img">
+    </div>
+
+    <!-- ================== VIDEO ================== -->
+    <div class="box">
+        <h2>🎥 Nhận diện từ Video</h2>
+        <input type="file" id="videoInput" accept="video/*">
+        <button onclick="uploadVideo()">Upload & Detect</button>
+        <video id="videoResult" class="result-video" controls></video>
+    </div>
+
+    <!-- ================== CAMERA REALTIME ================== -->
+    <div class="box">
+        <h2>📹 Camera Realtime</h2>
+        <button onclick="startCamera()">Start Camera</button>
+        <button onclick="stopCamera()">Stop</button>
+        <video id="liveCam" class="result-video" autoplay></video>
+    </div>
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
